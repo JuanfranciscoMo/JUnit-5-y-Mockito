@@ -1,4 +1,4 @@
-package com.morales.appmockito.ejemplos.services;
+package com.morales.appmockito.ejemplos;
 
 import com.morales.appmockito.ejemplos.models.Examen;
 
