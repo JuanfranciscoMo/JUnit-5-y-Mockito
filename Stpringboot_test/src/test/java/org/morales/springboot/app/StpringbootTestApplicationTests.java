@@ -72,10 +72,10 @@ class StpringbootTestApplicationTests {
 
 		verify(cuentaRepository, times(3)).findById(1L);
 		verify(cuentaRepository, times(3)).findById(2L);
-		verify(cuentaRepository, times(2)).update(any(Cuenta.class));
+		verify(cuentaRepository, times(2)).save(any(Cuenta.class));
 
 		verify(bancoRepositrory, times(2)).findById(1L);
-		verify(bancoRepositrory).update(any(Banco.class));
+		verify(bancoRepositrory).save(any(Banco.class));
 
 		verify(cuentaRepository, times(6)).findById(anyLong());
 		verify(cuentaRepository, never()).findAll();
@@ -123,13 +123,13 @@ class StpringbootTestApplicationTests {
 		verify(cuentaRepository, times(2)).findById(2L);
 
 		verify(cuentaRepository, never())
-				.update(any(Cuenta.class));
+				.save(any(Cuenta.class));
 
 		verify(bancoRepositrory, times(1))
 				.findById(1L);
 
 		verify(bancoRepositrory, never())
-				.update(any(Banco.class));
+				.save(any(Banco.class));
 
 		verify(cuentaRepository, times(5))
 				.findById(anyLong());
